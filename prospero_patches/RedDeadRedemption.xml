@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <TitleID>
+        <ID>PPSA30528</ID>
+    </TitleID>
+    <Metadata Title="Red Dead Redemption"
+              Name="Fixed Resolution 100% (Disable Dynamic Resolution)"
+              Author="par274"
+              Note="Disables dynamic resolution and renders at the full output resolution (3840x2160 at 4K output) before FSR. Without it the game lowers its render resolution whenever it misses its 60 fps target and stays at its 30% pixel floor (2104x1184), which looks blurry. Raises GPU load. Enable only one Fixed Resolution patch."
+              PatchVer="1.0"
+              AppVer="01.002.000"
+              ImageBase="0x800000000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x800f63227" Value="660f1f440000"/>
+            <Line Type="bytes" Address="0x800f63235" Value="c5fa100dbb3f5000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Red Dead Redemption"
+              Name="Fixed Resolution 75%"
+              Author="par274"
+              Note="Disables dynamic resolution and renders at 75% of the output resolution on each axis (2880x1620 at 4K output) before FSR. Without it the game lowers its render resolution whenever it misses its 60 fps target and stays at its 30% pixel floor (2104x1184), which looks blurry. Raises GPU load less than the 100% patch. Enable only one Fixed Resolution patch."
+              PatchVer="1.0"
+              AppVer="01.002.000"
+              ImageBase="0x800000000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x800f63227" Value="660f1f440000"/>
+            <Line Type="bytes" Address="0x800f63235" Value="c5fa100d3b4c5000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Red Dead Redemption"
+              Name="Fixed Resolution 67%"
+              Author="par274"
+              Note="Disables dynamic resolution and renders at 67% of the output resolution on each axis (2560x1440 at 4K output) before FSR. Without it the game lowers its render resolution whenever it misses its 60 fps target and stays at its 30% pixel floor (2104x1184), which looks blurry. The lightest of the Fixed Resolution patches. Enable only one Fixed Resolution patch."
+              PatchVer="1.0"
+              AppVer="01.002.000"
+              ImageBase="0x800000000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x800f63227" Value="660f1f440000"/>
+            <Line Type="bytes" Address="0x800f63235" Value="c5fa100d0f465000"/>
+        </PatchList>
+    </Metadata>
+</Patch>

@@ -25,6 +25,15 @@
       ]
     },
     {
+      "file": "RedDeadRedemption.xml",
+      "titleIds": [
+        "PPSA30528"
+      ],
+      "versions": [
+        "01.002.000"
+      ]
+    },
+    {
       "file": "Uncharted_LegacyThievesCollection.xml",
       "titleIds": [
         "PPSA05389",

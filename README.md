@@ -12,6 +12,7 @@ the supported title IDs, game versions, target executables and patch authors.
 | --- | --- | --- |
 | Demon's Souls | `01.000.000`, `01.004.000`, `01.007.000` | [DemonsSouls.xml](prospero_patches/DemonsSouls.xml) |
 | Ghost of Yōtei | `02.002.000` | [GhostOfYotei.xml](prospero_patches/GhostOfYotei.xml) |
+| Red Dead Redemption | `01.002.000` | [RedDeadRedemption.xml](prospero_patches/RedDeadRedemption.xml) |
 | Uncharted: Legacy of Thieves Collection | `01.000.000` | [Uncharted_LegacyThievesCollection.xml](prospero_patches/Uncharted_LegacyThievesCollection.xml) |
 
 The Uncharted file contains separate entries for A Thief's End and The Lost
@@ -25,6 +26,12 @@ CPU-limited scenes, at the cost of detail. Enable only one of them.
 **Idle Worker Nap** in `DemonsSouls.xml` reduces CPU use when workers have no
 job available. It may improve frame rate in CPU-limited scenes. It targets
 Demon's Souls 1.04 and 1.07.
+
+The **Fixed Resolution** patches in `RedDeadRedemption.xml` turn off dynamic
+resolution and render at a fixed 100%, 75% or 67% of the output resolution.
+Without them, the game keeps lowering its render resolution while it misses
+its 60 fps target and stays at its lowest step, which looks blurry. Enable only
+one of them. They target Red Dead Redemption 1.002.
 
 ## Using Patches in SharpEmu
 
