@@ -81,4 +81,18 @@
             <Line Type="mask" Address="55 48 89 e5 41 57 41 56 41 55 41 54 53 48 83 ec 38 4c 8b 3d 68 6c e9 01 48 8d 0d d9 ae 6a 02 48 89 fb 49 8b 07 48 89 45 d0 48 8b 01 48 89 45 b0 e8 9b 76 ff ff 80 3b 00 74 1c 49 8b 07 48 3b 45 d0 0f 85 f0 01 00 00 48 83 c4 38 5b 41 5c 41 5d 41 5e 41 5f 5d c3 48 8b 55 b0 49 89 c6 49 c7 c4 ff ff ff ff 45 31 ed 4a 8d 0c b5 e0 91 00 00 48 89 4d a8 48 01 d2 48 89 55 b0 8b 8b 08 0f 00 00" Value="554889e54157415641554154534883ec384c8b3d686ce901488d0dd9ae6a024889fb498b07488945d0488b01488945b0e89b76ffff803b00741c498b07483b45d00f85eb0100004883c4385b415c415d415e415f5dc3488b55b04989c649c7c4ffffffff4531ed4a8d0cb5e091000048894da84801d2488955b08b8b080f00004885c97431488b83100f0000480345a84869c92092000031d2833c10007f9b4a83bcf3900e00000075904881c2209200004839d175e3f3904e8bbcf3100e0000bf33000000e896906301e83163ffff4c29f84885c00f8e11010000483b45b00f86ec00000031c94883bb880e00000074324881f910270000731148ffc1f3904883bb880e00000075e8eb18bf01000000e88b5f000031c9f3904883bb880e00000075ce31c0f04c0fb1a3880e000075c131f64585ed4889df0faee8400f95c6e85c0e000041ffc541bf0000000084c0450f45fd0f84b50000004183fd020f82ab000000488b0506bc6a028038000f849b000000803dfec46a02000f8587000000488d055e02c501bf05000000be01000000488d153a03cb014c8d4db831c94531c0488945b8488d058a02c501488945c0488d05926cca01c745c8d10200004889042431c0e8d768000084c0743acd41eb3d4589ef803b014589fd4c8b3d9f6ae9010f8593feffffe94efeffff4589ef803b014589fd4c8b3d846ae9010f8578feffffe933feffffc6056ac46a02010faef831c0488783880e0000803b014589fd4c8b3d596ae9010f854dfeffffe908feffffe8c98363010f0bcccccccccccccc"/>
         </PatchList>
     </Metadata>
+    <Metadata Title="Demon's Souls"
+              Name="Frame-Time Physics Step"
+              Author="par274"
+              Note="Keeps clothing, hair and physics moving naturally when the game runs below its target frame rate. For game version 1.07."
+              PatchVer="1.0"
+              AppVer="01.007.000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="mask" Address="c5 fa 11 87 ac 0c 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 2a 48 8b 05 ?? ?? ?? ?? 80 38 01 75 07 c5 fa 10 43 2c eb 17" Offset="32" Value="0f1f440000"/>
+            <Line Type="mask" Address="c5 fa 11 87 48 08 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 2a 48 8b 05 ?? ?? ?? ?? 80 38 01 75 07 c5 fa 10 4b 2c eb 17" Offset="32" Value="0f1f440000"/>
+            <Line Type="mask" Address="48 8b 05 ?? ?? ?? ?? c5 fa 10 45 d8 80 38 01 75 11 48 8b 05 ?? ?? ?? ?? 80 38 01 75 49 c5 fa 10 43 2c" Offset="29" Value="0f1f440000"/>
+            <Line Type="mask" Address="48 8b 05 ?? ?? ?? ?? 80 38 01 75 29 48 8b 05 ?? ?? ?? ?? 80 38 01 75 06 c5 fa 10 47 2c c3" Offset="24" Value="0f1f440000"/>
+        </PatchList>
+    </Metadata>
 </Patch>
