@@ -85,12 +85,12 @@
               Name="Frame-Time Physics Step"
               Author="par274"
               Note="Keeps clothing, hair and physics moving naturally when the game runs below its target frame rate. For game version 1.07."
-              PatchVer="1.0"
+              PatchVer="1.1"
               AppVer="01.007.000"
               AppElf="eboot.bin">
         <PatchList>
-            <Line Type="mask" Address="c5 fa 11 87 ac 0c 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 2a 48 8b 05 ?? ?? ?? ?? 80 38 01 75 07 c5 fa 10 43 2c eb 17" Offset="32" Value="0f1f440000"/>
-            <Line Type="mask" Address="c5 fa 11 87 48 08 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 2a 48 8b 05 ?? ?? ?? ?? 80 38 01 75 07 c5 fa 10 4b 2c eb 17" Offset="32" Value="0f1f440000"/>
+            <Line Type="mask_jump32" Address="c5 fa 11 87 ac 0c 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 2a 48 8b 05 ?? ?? ?? ?? 80 38 01 75 07 c5 fa 10 43 2c eb 17" Offset="32" Size="5" Target="c5 fa 58 0e c5 fa 11 0e c7 02 01 00 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 42" Value="c5fa108bb00c0000c5f2c2532c09c4e3714ac820c5fa5cc1b8cdcc4c3dc5f96ed0c5fa59c2c5fa58c1"/>
+            <Line Type="mask_jump32" Address="c5 fa 11 87 48 08 00 00 48 8b 05 ?? ?? ?? ?? 80 38 01 75 2a 48 8b 05 ?? ?? ?? ?? 80 38 01 75 07 c5 fa 10 4b 2c eb 17" Offset="32" Size="5" Target="8b 05 ?? ?? ?? ?? c5 ea 2a 00 c5 fa 10 15 ?? ?? ?? ?? c5 ea 5e c0 c5 f2 5e c8" Value="c5fa10934c080000c5eac25b2c09c4e3694ad030c5fa5ccab8cdcc4c3dc5f96ed8c5f259cbc5f258ca"/>
             <Line Type="mask" Address="48 8b 05 ?? ?? ?? ?? c5 fa 10 45 d8 80 38 01 75 11 48 8b 05 ?? ?? ?? ?? 80 38 01 75 49 c5 fa 10 43 2c" Offset="29" Value="0f1f440000"/>
             <Line Type="mask" Address="48 8b 05 ?? ?? ?? ?? 80 38 01 75 29 48 8b 05 ?? ?? ?? ?? 80 38 01 75 06 c5 fa 10 47 2c c3" Offset="24" Value="0f1f440000"/>
         </PatchList>
