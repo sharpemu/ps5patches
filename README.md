@@ -25,7 +25,12 @@ CPU-limited scenes, at the cost of detail. Enable only one of them.
 
 **Idle Worker Nap** in `DemonsSouls.xml` reduces CPU use when workers have no
 job available. It may improve frame rate in CPU-limited scenes. It targets
-Demon's Souls 1.04 and 1.07.
+Demon's Souls 1.04 and 1.07. Version 1.4 for 1.07 naps 2.5 ms instead of 51 µs:
+up to +4.9% FPS over version 1.3.
+
+**XPR Index Culling Off** and **Skip Named GPU Profiling Timestamps** in
+`DemonsSouls.xml` remove GPU work the emulator pays for but the picture does not
+need: up to +12.7% and +4% FPS. They target Demon's Souls 1.07.
 
 The **Fixed Resolution** patches in `RedDeadRedemption.xml` turn off dynamic
 resolution and render at a fixed 100%, 75% or 67% of the output resolution.
