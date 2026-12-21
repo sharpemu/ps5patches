@@ -32,6 +32,13 @@ up to +4.9% FPS over version 1.3.
 `DemonsSouls.xml` remove GPU work the emulator pays for but the picture does not
 need: up to +12.7% and +4% FPS. They target Demon's Souls 1.07.
 
+**Internal Resolution 1080p** and **Internal Resolution 1440p** in
+`DemonsSouls.xml` render the 3D scene at 1920x1080 or 2560x1440 in every 4K
+graphics mode, to match a 1080p or 1440p monitor. The game still outputs
+3840x2160 with its 4K menu and HUD layout, and the selected graphics mode is
+otherwise unchanged. Enable only one of them. They target Demon's Souls 1.04
+and 1.07.
+
 The **Fixed Resolution** patches in `RedDeadRedemption.xml` turn off dynamic
 resolution and render at a fixed 100%, 75% or 67% of the output resolution.
 Without them, the game keeps lowering its render resolution while it misses

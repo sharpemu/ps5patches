@@ -120,4 +120,54 @@
             <Line Type="bytes" Address="0x800999423" Value="4839ff" />
         </PatchList>
     </Metadata>
+    <Metadata Title="Demon's Souls"
+              Name="Internal Resolution 1080p"
+              Author="par274"
+              Note="For 1080p displays: renders the 3D scene at 1920x1080 instead of 2560x1440 in Performance mode and 3840x2160 in Cinematic mode. The game still outputs 3840x2160 and keeps its 4K menu and HUD layout; only the 3D scene resolution changes. Enable only one Internal Resolution patch. For game version 1.04."
+              PatchVer="1.0"
+              AppVer="01.004.000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="mask" Address="40 06 00 00 80 07 00 00 00 0a 00 00 00 0f 00 00 38 04 00 00 38 04 00 00 70 08 00 00 70 08 00 00" Value="40060000800700008007000080070000"/>
+            <Line Type="mask" Address="84 03 00 00 38 04 00 00 a0 05 00 00 70 08 00 00" Value="84030000380400003804000038040000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Demon's Souls"
+              Name="Internal Resolution 1080p"
+              Author="par274"
+              Note="For 1080p displays: renders the 3D scene at 1920x1080 instead of 2560x1440 in Performance mode, 3840x2160 in Cinematic mode and 2688x1512 in PS5 Pro mode. The game still outputs 3840x2160 and keeps its 4K menu and HUD layout; only the 3D scene resolution changes. Enable only one Internal Resolution patch. For game version 1.07."
+              PatchVer="1.0"
+              AppVer="01.007.000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="mask" Address="c5 fb 10 0d ad d1 be 01 c5 fb 10 05 c5 eb be 01 eb 3e c5 fb 10 05 bb a1 be 01 eb 30 c5 fb 10 0d b1 a1 be 01 c5 fb 10 05 c9 ee be 01 eb 22 c5 fb 10 0d 9f a1 be 01 c5 fb 10 05 d7 bd be 01 c6 45 dc 01 eb 0c c5 fb 10 05 69 d1 be 01 c5 f8 28 c8" Value="c5fb100dadd1be01c5fb1005c5ebbe01eb3eeb081005bba1be01eb30c5fb100db1a1be01c5fb100589d1be01eb22c5fb100d9fa1be01c5fb100577d1be01c645dc01eb0cc5fb100569d1be01c5f828c8"/>
+            <Line Type="mask" Address="c5 fb 10 0d 48 c6 be 01 c5 fb 10 05 60 e0 be 01 eb 3e c5 fb 10 05 56 96 be 01 eb 30 c5 fb 10 0d 4c 96 be 01 c5 fb 10 05 64 e3 be 01 eb 22 c5 fb 10 0d 3a 96 be 01 c5 fb 10 05 72 b2 be 01 c6 45 9c 01 eb 0c c5 fb 10 05 04 c6 be 01 c5 f8 28 c8" Value="c5fb100d48c6be01c5fb100560e0be01eb3eeb0810055696be01eb30c5fb100d4c96be01c5fb100524c6be01eb22c5fb100d3a96be01c5fb100512c6be01c6459c01eb0cc5fb100504c6be01c5f828c8"/>
+            <Line Type="mask" Address="40 06 00 00 80 07 00 00 00 0a 00 00 00 0f 00 00 80 0a 00 00 84 03 00 00 38 04 00 00 a0 05 00 00 70 08 00 00 e8 05 00 00 80 07 00 00 80 07 00 00 00 0f 00 00 00 0f 00 00 00 0f 00 00 38 04 00 00 38 04 00 00 70 08 00 00 70 08 00 00 70 08 00 00" Value="40060000800700008007000080070000800700008403000038040000380400003804000038040000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Demon's Souls"
+              Name="Internal Resolution 1440p"
+              Author="par274"
+              Note="For 1440p displays: renders the 3D scene at 2560x1440 in Cinematic mode too, instead of 3840x2160. Performance mode already renders at 2560x1440. The game still outputs 3840x2160 and keeps its 4K menu and HUD layout; only the 3D scene resolution changes. Enable only one Internal Resolution patch. For game version 1.04."
+              PatchVer="1.0"
+              AppVer="01.004.000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="mask" Address="40 06 00 00 80 07 00 00 00 0a 00 00 00 0f 00 00 38 04 00 00 38 04 00 00 70 08 00 00 70 08 00 00" Value="4006000080070000000a0000000a0000"/>
+            <Line Type="mask" Address="84 03 00 00 38 04 00 00 a0 05 00 00 70 08 00 00" Value="8403000038040000a0050000a0050000"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="Demon's Souls"
+              Name="Internal Resolution 1440p"
+              Author="par274"
+              Note="For 1440p displays: renders the 3D scene at 2560x1440 in Cinematic mode too, instead of 3840x2160, and in PS5 Pro mode instead of 2688x1512. Performance mode already renders at 2560x1440. The game still outputs 3840x2160 and keeps its 4K menu and HUD layout; only the 3D scene resolution changes. Enable only one Internal Resolution patch. For game version 1.07."
+              PatchVer="1.0"
+              AppVer="01.007.000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="mask" Address="c5 fb 10 0d ad d1 be 01 c5 fb 10 05 c5 eb be 01 eb 3e c5 fb 10 05 bb a1 be 01 eb 30 c5 fb 10 0d b1 a1 be 01 c5 fb 10 05 c9 ee be 01 eb 22 c5 fb 10 0d 9f a1 be 01 c5 fb 10 05 d7 bd be 01 c6 45 dc 01 eb 0c c5 fb 10 05 69 d1 be 01 c5 f8 28 c8" Value="c5fb100dadd1be01c5fb1005c5ebbe01eb3eeb081005bba1be01eb30c5fb100db1a1be01c5fb1005c9eebe01eb22c5fb100d9fa1be01c5fb1005b7eebe01c645dc01eb0cc5fb100569d1be01c5f828c8"/>
+            <Line Type="mask" Address="c5 fb 10 0d 48 c6 be 01 c5 fb 10 05 60 e0 be 01 eb 3e c5 fb 10 05 56 96 be 01 eb 30 c5 fb 10 0d 4c 96 be 01 c5 fb 10 05 64 e3 be 01 eb 22 c5 fb 10 0d 3a 96 be 01 c5 fb 10 05 72 b2 be 01 c6 45 9c 01 eb 0c c5 fb 10 05 04 c6 be 01 c5 f8 28 c8" Value="c5fb100d48c6be01c5fb100560e0be01eb3eeb0810055696be01eb30c5fb100d4c96be01c5fb100564e3be01eb22c5fb100d3a96be01c5fb100552e3be01c6459c01eb0cc5fb100504c6be01c5f828c8"/>
+            <Line Type="mask" Address="40 06 00 00 80 07 00 00 00 0a 00 00 00 0f 00 00 80 0a 00 00 84 03 00 00 38 04 00 00 a0 05 00 00 70 08 00 00 e8 05 00 00 80 07 00 00 80 07 00 00 00 0f 00 00 00 0f 00 00 00 0f 00 00 38 04 00 00 38 04 00 00 70 08 00 00 70 08 00 00 70 08 00 00" Value="4006000080070000000a0000000a0000000a00008403000038040000a0050000a0050000a0050000"/>
+        </PatchList>
+    </Metadata>
 </Patch>
