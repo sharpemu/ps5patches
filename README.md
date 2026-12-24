@@ -47,6 +47,10 @@ one of them. They target Red Dead Redemption 1.002.
 
 ## Using Patches in SharpEmu
 
+When a game with recommended patches is started from the library for the first
+time, SharpEmu downloads its patch file and offers to enable them. To choose
+patches yourself:
+
 1. Right-click the game in the library and select **Patches**.
 2. Click **Download patches**. SharpEmu checks the title ID and installed game
    version, then downloads only matching XML files from this repository.
@@ -102,6 +106,18 @@ your patch to that file. Keep the original author credits and provide:
 - `PatchVer`: the patch revision, separate from the game version.
 - `AppElf`: the executable to patch, usually `eboot.bin`.
 - `ImageBase`: the base address used when creating the patch addresses.
+
+To have SharpEmu offer a patch when the game is first started, add a
+`Recommended` line after `TitleID` with the same `Name` and `AppVer` as the patch:
+
+```xml
+<Recommended Name="Example Patch" AppVer="01.004.000"/>
+```
+
+Recommend only patches that help nearly everyone, work together and have no visual
+cost. Keep the line outside `Metadata`: SharpEmu identifies a patch by the contents
+of its `Metadata` element, so changing that element turns the patch off for everyone
+who enabled it.
 
 Use English game names for filenames, uppercase title IDs and lowercase hex for
 addresses and byte values. Submit byte strings without spaces for consistency.

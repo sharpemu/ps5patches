@@ -23,6 +23,10 @@ def build_index(root: Path) -> dict:
             raise ValueError(f"Invalid XML root: {path.name}")
         title_ids = sorted({(node.text or "").strip().upper() for node in patch.findall("TitleID/ID")})
         versions = sorted({node.get("AppVer", "") for node in patch.findall("Metadata")})
+        available = {(node.get("Name"), node.get("AppVer")) for node in patch.findall("Metadata")}
+        for node in patch.findall("Recommended"):
+            if (node.get("Name"), node.get("AppVer")) not in available:
+                raise ValueError(f"Recommended names an unknown patch: {path.name}: {node.get('Name')} ({node.get('AppVer')})")
         if not title_ids or any(not re.fullmatch(r"PPSA[0-9]{5}", title_id) for title_id in title_ids):
             raise ValueError(f"Missing or invalid title IDs: {path.name}")
         if not versions or any(version.casefold() != "mask" and not re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", version) for version in versions):

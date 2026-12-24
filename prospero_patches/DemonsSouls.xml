@@ -6,6 +6,11 @@
         <ID>PPSA01341</ID>
         <ID>PPSA01342</ID>
     </TitleID>
+    <Recommended Name="Idle Worker Nap" AppVer="01.004.000"/>
+    <Recommended Name="Idle Worker Nap" AppVer="01.007.000"/>
+    <Recommended Name="Frame-Time Physics Step" AppVer="01.007.000"/>
+    <Recommended Name="XPR Index Culling Off" AppVer="01.007.000"/>
+    <Recommended Name="Skip Named GPU Profiling Timestamps" AppVer="01.007.000"/>
     <Metadata Title="Demon Souls"
               Name="Debug Menu"
               Author="illusion"
