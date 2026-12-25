@@ -9,6 +9,35 @@
     <Recommended Name="Frame-Time Physics Step" AppVer="01.007.000"/>
     <Recommended Name="XPR Index Culling Off" AppVer="01.007.000"/>
     <Recommended Name="Skip Named GPU Profiling Timestamps" AppVer="01.007.000"/>
+    <Upscaling AppVer="01.007.000"
+               ImageBase="0x800000000"
+               AppElf="eboot.bin"
+               OutputWidth="3840"
+               OutputHeight="2160">
+        <PatchList>
+            <Line Type="bytes" Address="0x8009e4b3a" Value="6690"/>
+            <Line Type="bytes" Address="0x800a5370a" Value="83783c037215488b4e50c5fa2c49043b0d45b4ab010f93c0c36690"/>
+            <Line Type="bytes" Address="0x80090a66d" Value="eb1a"/>
+            <Line Type="bytes" Address="0x80090a677" Value="eb10"/>
+            <Line Type="bytes" Address="0x80090a695" Value="b7eebe01"/>
+            <Line Type="bytes" Address="0x80090b1d2" Value="eb1a"/>
+            <Line Type="bytes" Address="0x80090b1dc" Value="eb10"/>
+            <Line Type="bytes" Address="0x80090b1fa" Value="52e3be01"/>
+            <Line Type="bytes" Address="0x80090abac" Value="0000010101000000"/>
+            <Line Type="bytes" Address="0x8008b37f0" Value="4c89ffe80b0000000f84f1010000e9a50000004c8b47084983f80d721f4c0307418178fb2e6373647512418b40f3488d3d08000000b918000000f2afc3366236316363663133636537313131353630323735333832373964616565323831633130396333353036323430366531306536353263623636656433613231396265363163323737636630656430643966396136656631633034633965393033cccccccccccccccccccccccccccccccccccccccccccccccccccccc"/>
+            <Line Type="bytes" Address="0x800b8e97c" Value="4c89f7e87f4ed2ff7575488d3d773c85010f1f00"/>
+            <Line Type="bytes32" Address="0x8024f9550" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x8024f9554" Value="RenderHeight"/>
+            <Line Type="bytes32" Address="0x80250eb50" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x80250eb54" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x80250eb58" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x80250eb64" Value="RenderHeight"/>
+            <Line Type="bytes32" Address="0x80250eb68" Value="RenderHeight"/>
+            <Line Type="bytes32" Address="0x80250eb6c" Value="RenderHeight"/>
+            <Line Type="bytes" Address="0x8009edb2e" Value="ba"/>
+            <Line Type="bytes32" Address="0x8009edb2f" Value="JitterPhases"/>
+        </PatchList>
+    </Upscaling>
     <Metadata Title="Demon Souls"
               Name="Debug Menu"
               Author="illusion"

@@ -137,6 +137,23 @@ python scripts/update_index.py
 python scripts/update_index.py --check
 ```
 
+### Upscaling Entry
+
+An `Upscaling` element beside the `Metadata` elements lets SharpEmu run a game's own
+PSSR pass on the base PS5 console model. It is not listed as a patch. SharpEmu applies
+it after the enabled patches when a quality is selected on the launcher's Upscaling page
+or `SHARPEMU_PSSR_QUALITY` is `quality` or `dlaa`, so it replaces the resolution of a
+preset. A game without an entry for its version runs without upscaling in PS5 mode.
+
+It takes `AppVer`, `ImageBase`, `AppElf` and a `PatchList` like `Metadata`, plus the
+game's output size in `OutputWidth` and `OutputHeight`. A `Value` can be one of these
+names, which SharpEmu replaces with a number for the display and quality in use:
+
+| Name | Number |
+| --- | --- |
+| `RenderWidth`, `RenderHeight` | Resolution at which the game renders the 3D scene |
+| `JitterPhases` | Number of camera jitter positions the upscaler needs |
+
 ### Patch Types
 
 This reference covers the types listed by
