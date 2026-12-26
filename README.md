@@ -145,8 +145,9 @@ python scripts/update_index.py --check
 
 ### Upscaling Entry
 
-An `Upscaling` element beside the `Metadata` elements lets SharpEmu run a game's own
-PSSR pass on the base PS5 console model. It is not listed as a patch. SharpEmu applies
+An `Upscaling` element beside the `Metadata` elements lets SharpEmu upscale a game on
+the base PS5 console model. It turns on the game's own PSSR pass, or replaces the game's
+temporal anti-aliasing pass when it has no PSSR. It is not listed as a patch. SharpEmu applies
 it after the enabled patches when a quality is selected on the launcher's Upscaling page
 or `SHARPEMU_PSSR_QUALITY` is `quality` or `dlaa`, so it replaces the resolution of a
 preset. A game without an entry for its version runs without upscaling in PS5 mode.

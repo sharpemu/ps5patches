@@ -3,6 +3,44 @@
     <TitleID>
         <ID>PPSA10112</ID>
     </TitleID>
+    <Upscaling AppVer="01.000.001"
+               ImageBase="0x800000000"
+               AppElf="eboot.bin"
+               OutputWidth="3840"
+               OutputHeight="2160">
+        <PatchList>
+            <Line Type="bytes" Address="0x803e14970" Value="eb48"/>
+            <Line Type="bytes" Address="0x802a4f9cf" Value="eb28"/>
+            <Line Type="bytes" Address="0x802a4fbb4" Value="31c9"/>
+            <Line Type="bytes" Address="0x802a5e3b0" Value="c4a17a1004b041837c9f8801752041837c9f84027518c5fa2a05c6000000c5fa5c05c2000000c5fa5e05be000000c4c17a5980b4000000e92f570800488bb560"/>
+            <Line Type="bytes" Address="0x802a5e3f0" Value="ffffff83bd80feffff01750f31f689b580feffffc6856effffff01e9feb7feff488b8530ffffffb953505352833801b8010000000f44c141898618010000e9d3"/>
+            <Line Type="bytes" Address="0x802a5e430" Value="b9feff81bd3cffffff5350535275434c89c7488bb548ffffffe8520000004c8b8578ffffff4c8b8d70ffffff4c8bb528ffffff4c8b9d68ffffff488b8550ffff"/>
+            <Line Type="bytes" Address="0x802a5e470" Value="ff8b00488b8d58ffffff488b09e928aaffff498b50304c8bb528ffffffe98fa9ffff6690"/>
+            <Line Type="bytes32" Address="0x802a5e494" Value="RenderWidth"/>
+            <Line Type="bytes" Address="0x802a5e498" Value="0000803e0000704541574156534889f34989fe488b473048"/>
+            <Line Type="bytes" Address="0x802a5e4b0" Value="83c0074883e0f8488d4858483b4f3876204d8d7e304c89ffbe60000000e89e8796fe498b074883c0074883e0f8488d485849894e3041ff4614498b4e08488901"/>
+            <Line Type="bytes" Address="0x802a5e4f0" Value="488d480849894e0848c7400800000000488d4810488908488d0da200000048894810488d0dc703000048894818488b8b68020000488b491048894820488b8bb0"/>
+            <Line Type="bytes" Address="0x802a5e530" Value="010000488b491048894828488b8b20020000488b491048894830488b8b10020000488b491048894838488b8b3802000048894840c5fa2c8b40010000c5fa2c93"/>
+            <Line Type="bytes" Address="0x802a5e570" Value="44010000c1e21009ca8950488b4b3089484cc5fa108358020000c5fa114050c5fa10835c020000c5fa1140545b415e415fc366666666662e0f1f840000000000"/>
+            <Line Type="bytes" Address="0x802a5e5b0" Value="4157415641554154534889fb4c8b6e28498b4500488d0d654e6dfe498d95080100004981c530020000483948204c0f45ea488b7f28488b07ff50504989c6488b"/>
+            <Line Type="bytes" Address="0x802a5e5f0" Value="7b30488b07ff50504989c7488b7b38488b07ff50504989c44c89efbe9a000000e86b1de9014885c00f84ad02000048b9535053520117020048894808c7401001"/>
+            <Line Type="bytes" Address="0x802a5e630" Value="0000008b4b48894814488b4b20c5f8104148c5f8114018c5f8104158c5f8114028c4c178104608c5f8114038c4c178104618c5f8114048c4c178104708c5f811"/>
+            <Line Type="bytes" Address="0x802a5e670" Value="4058c4c178104718c5f8114068c4c17810442408c5f8118098000000c4c17810442418c5f81180a8000000488b53408b4a240fb7522848c1e220c5fa10840a74"/>
+            <Line Type="bytes" Address="0x802a5e6b0" Value="080000c5fa118024010000c5f810840a00020000c5f811802c010000c5f810840a10020000c5f811803c010000c5f810840a20020000c5f811804c010000c5f8"/>
+            <Line Type="bytes" Address="0x802a5e6f0" Value="10840a30020000c5f811805c010000c5fa10840ab0000000c5fa11806c010000c5fa10840a90000000c5fa118078010000c5fa10840a80000000c5fa11808401"/>
+            <Line Type="bytes" Address="0x802a5e730" Value="0000c5fa10840aa0000000c5fa5ac0c5fb118090010000c5fa10840ab4000000c5fa118070010000c5fa10840a94000000c5fa11807c010000c5fa10840a8400"/>
+            <Line Type="bytes" Address="0x802a5e770" Value="0000c5fa118088010000c5fa10840aa4000000c5fa5ac0c5fb118098010000c5fa10840ab8000000c5fa118074010000c5fa10840a98000000c5fa1180800100"/>
+            <Line Type="bytes" Address="0x802a5e7b0" Value="00c5fa10840a88000000c5fa11808c010000c5fa10840aa8000000c5fa5ac0c5fb1180a0010000c5fa10840ae0080000c5fa1180a8010000c780ac0100000000"/>
+            <Line Type="bytes" Address="0x802a5e7f0" Value="807fc5fa2cb40a2008000089b0b0010000c5fa2cb40a2408000089b0b4010000c5fa2cb40a1008000089b0b8010000c5fa2cb40a1408000089b0bc010000c5fa"/>
+            <Line Type="bytes" Address="0x802a5e830" Value="104350c5fa1180c0010000c5fa104354c5fa1180c40100008b734c89b0dc010000c780e001000000800100c5f810840aa0070000c5f8118018020000c5f81084"/>
+            <Line Type="bytes" Address="0x802a5e870" Value="0ab0070000c5f8118028020000c5f810840ac0070000c5f8118038020000c5f810840ad0070000c5f811804802000048b9ab418040ab41804048898858020000"/>
+            <Line Type="bytes" Address="0x802a5e8b0" Value="48b92b4100c02b4100c0488988600200000faef8c740045a0e75685b415c415d415e415fc366662e0f1f840000000000c3"/>
+            <Line Type="bytes" Address="0x802ae3b0c" Value="e99fa8f7ffcccccccccccccccccccc"/>
+            <Line Type="bytes" Address="0x802a49c07" Value="e9e0470100cccc"/>
+            <Line Type="bytes" Address="0x802a49dfb" Value="e910460100cccccccccccc"/>
+            <Line Type="bytes" Address="0x802a58e16" Value="e918560000cccccccccccc"/>
+        </PatchList>
+    </Upscaling>
     <Metadata Title="SILENT HILL: The Short Message"
               Name="Steady Volumetric Fog"
               Author="par274"
