@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <TitleID>
+        <ID>PPSA10112</ID>
+    </TitleID>
+    <Metadata Title="SILENT HILL: The Short Message"
+              Name="Steady Volumetric Fog"
+              Author="par274"
+              Note="Turns off the frame history of the volumetric fog (r.VolumetricFog.TemporalReprojection) and softens the fog right next to each light (r.VolumetricFog.InverseSquaredLightDistanceBiasScale 4). The game tunes the history for 60 fps. At lower frame rates the light of the phone's torch spreads over the phone screen and flickers while walking. The phone screen gets darker than on the console, and the fog is slightly thinner."
+              PatchVer="1.1"
+              AppVer="01.000.001"
+              ImageBase="0x800000000"
+              AppElf="eboot.bin">
+        <PatchList>
+            <Line Type="bytes" Address="0x802c5c8f9" Value="e9de00000090"/>
+            <Line Type="bytes" Address="0x802c60121" Value="31c90f1f4000"/>
+            <Line Type="bytes" Address="0x802c60296" Value="31c90f1f4000"/>
+            <Line Type="bytes" Address="0x802c603c2" Value="31c90f1f4000"/>
+            <Line Type="bytes" Address="0x802c938c8" Value="488d0da5bbc703"/>
+            <Line Type="bytes" Address="0x802c96f1b" Value="488d0d5285c703"/>
+        </PatchList>
+    </Metadata>
+</Patch>

@@ -34,6 +34,15 @@
       ]
     },
     {
+      "file": "SilentHillTheShortMessage.xml",
+      "titleIds": [
+        "PPSA10112"
+      ],
+      "versions": [
+        "01.000.001"
+      ]
+    },
+    {
       "file": "Uncharted_LegacyThievesCollection.xml",
       "titleIds": [
         "PPSA05389",
