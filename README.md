@@ -161,6 +161,9 @@ names, which SharpEmu replaces with a number for the display and quality in use:
 | `RenderWidth`, `RenderHeight` | Resolution at which the game renders the 3D scene |
 | `JitterPhases` | Number of camera jitter positions the upscaler needs |
 
+`DemonsSouls.xml` has entries for 1.05 and 1.07. **Download patches** does not offer the
+file for 1.05, which has no other patch: copy it into `user/patches/` by hand.
+
 ### Patch Types
 
 This reference covers the types listed by

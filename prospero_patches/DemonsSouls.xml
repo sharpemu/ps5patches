@@ -39,6 +39,36 @@
             <Line Type="bytes32" Address="0x8009edb2f" Value="JitterPhases"/>
         </PatchList>
     </Upscaling>
+    <Upscaling AppVer="01.005.000"
+               ImageBase="0x800000000"
+               AppElf="eboot.bin"
+               OutputWidth="3840"
+               OutputHeight="2160">
+        <PatchList>
+            <Line Type="bytes" Address="0x8007f17c8" Value="b801000000"/>
+            <Line Type="bytes" Address="0x8009c6b8a" Value="6690"/>
+            <Line Type="bytes" Address="0x800a355da" Value="83783c037215488b4e50c5fa2c49043b0db5d0b6010f93c0c36690"/>
+            <Line Type="bytes" Address="0x8008eea7b" Value="eb1e"/>
+            <Line Type="bytes" Address="0x8008eea8d" Value="eb0c"/>
+            <Line Type="bytes" Address="0x8008eeaa7" Value="7947b201"/>
+            <Line Type="bytes" Address="0x8008ef5e5" Value="eb1e"/>
+            <Line Type="bytes" Address="0x8008ef5f7" Value="eb0c"/>
+            <Line Type="bytes" Address="0x8008ef611" Value="0f3cb201"/>
+            <Line Type="bytes" Address="0x8008eefbc" Value="0000010101000000"/>
+            <Line Type="bytes" Address="0x800897f35" Value="4c89ffe80b0000000f84ec010000e9a00000004c8b47084983f80d721f4c0307418178fb2e6373647512418b40f3488d3d08000000b918000000f2afc3366236316363663133636537313131353630323735333832373964616565323831633130396333353036323430366531306536353263623636656433613231396265363163323737636630656430643966396136656631633034633965393033cccccccccccccccccccccccccccccccccccccccccccc"/>
+            <Line Type="bytes" Address="0x800b6f3ec" Value="4c89f7e8548bd2ff7575488d3dfb6890010f1f00"/>
+            <Line Type="bytes32" Address="0x802413224" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x802413228" Value="RenderHeight"/>
+            <Line Type="bytes32" Address="0x8025a2690" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x8025a2694" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x8025a2698" Value="RenderWidth"/>
+            <Line Type="bytes32" Address="0x8025a26a4" Value="RenderHeight"/>
+            <Line Type="bytes32" Address="0x8025a26a8" Value="RenderHeight"/>
+            <Line Type="bytes32" Address="0x8025a26ac" Value="RenderHeight"/>
+            <Line Type="bytes" Address="0x8009cfc4c" Value="ba"/>
+            <Line Type="bytes32" Address="0x8009cfc4d" Value="JitterPhases"/>
+        </PatchList>
+    </Upscaling>
     <Metadata Title="Demon Souls"
               Name="Debug Menu"
               Author="illusion"
