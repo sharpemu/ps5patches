@@ -11,6 +11,7 @@ the supported title IDs, game versions, target executables and patch authors.
 | Game | Game Versions | Patch File |
 | --- | --- | --- |
 | Demon's Souls | `01.000.000`, `01.004.000`, `01.007.000` | [DemonsSouls.xml](prospero_patches/DemonsSouls.xml) |
+| EA SPORTS UFC 6 | `01.005.000` | [EASportsUFC6.xml](prospero_patches/EASportsUFC6.xml) |
 | Ghost of Yōtei | `02.002.000` | [GhostOfYotei.xml](prospero_patches/GhostOfYotei.xml) |
 | Red Dead Redemption | `01.002.000` | [RedDeadRedemption.xml](prospero_patches/RedDeadRedemption.xml) |
 | SILENT HILL: The Short Message | `01.000.001` | [SilentHillTheShortMessage.xml](prospero_patches/SilentHillTheShortMessage.xml) |
@@ -43,6 +44,10 @@ graphics mode, to match a 1080p or 1440p monitor. The game still outputs
 3840x2160 with its 4K menu and HUD layout, and the selected graphics mode is
 otherwise unchanged. Enable only one of them, and none together with the **Medium**,
 **Low** or **Very Low** preset. They target Demon's Souls 1.04 and 1.07.
+
+**Normal Fight Speed** in `EASportsUFC6.xml` keeps fights at normal speed when the game
+runs below 60 fps. The game moves a fight forward by one step per frame, so without the
+patch a fight at 30 fps runs at half speed. It targets EA SPORTS UFC 6 1.005.
 
 The **Fixed Resolution** patches in `RedDeadRedemption.xml` turn off dynamic
 resolution and render at a fixed 100%, 75% or 67% of the output resolution.
